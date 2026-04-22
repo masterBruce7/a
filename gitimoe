@@ -1,0 +1,22 @@
+# Proteus files
+*.pdsbak
+*.bak
+*.DBK
+*.backup
+
+# Windows system files
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Arduino temporary files
+*.prefs
+*.cache
+*.tmp
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
